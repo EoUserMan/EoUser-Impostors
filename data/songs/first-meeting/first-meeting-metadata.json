@@ -1,0 +1,42 @@
+{
+  "version": "2.2.4",
+  "songName": "First Meeting",
+  "artist": "EoUser",
+  "charter": "EoUser",
+  "offsets": {},
+  "playData": {
+    "songVariations": [],
+    "difficulties": [
+      "easy"
+    ],
+    "characters": {
+      "player": "eouser",
+      "girlfriend": "gf",
+      "opponent": "bf",
+      "opponentVocals": [],
+      "playerVocals": []
+    },
+    "stage": "mainStage",
+    "noteStyle": "funkin",
+    "ratings": {
+      "easy": 1
+    },
+    "album": null,
+    "previewStart": 0,
+    "previewEnd": 10000
+  },
+  "generatedBy": "EoUser's Impostor v0.1.0",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 120,
+      "bt": [
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ]
+}
