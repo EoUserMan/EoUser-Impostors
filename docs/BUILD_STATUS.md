@@ -1,20 +1,18 @@
 # v0.1.0 build status
 
-## Included in the downloadable test archive
-- V-Slice / Polymod mod metadata (API template 0.8.7).
-- EoUser character registry and playable-player registry.
-- Artist-provided EoUser artwork as the idle/temporary singing atlas.
-- Artist-provided death artwork assigned to firstDeath, deathLoop, and deathConfirm.
-- DarkExplorer artwork as a separate asset.
-- Original 32-second instrumental, 120 BPM.
-- Easy chart (96 notes) and Story Mode level entry.
+The downloadable test archive contains:
+- EoUser character and playable-player registry entries.
+- Original 32-second instrumental track, First Meeting (120 BPM).
+- Easy chart with 96 notes.
+- Boyfriend remains the opponent.
+- The newly supplied black-suited artwork is assigned to EoUser's death animations.
+- The earlier DarkExplorer artwork is included separately.
 
-## Known limitations
-- The supplied standing art is reused for all four singing directions until the artist supplies directional singing poses.
-- Freeplay DJ / Character Select visuals reuse base-game Boyfriend/GF assets.
-- DarkExplorer 0.1% random selection is not hooked into the Game Over state.
-- Terminal UI, command parser integration, and Android soft-keyboard input are not implemented.
-- This archive has not yet been tested in the Android game. Match api_version to the installed game build.
+Limitations:
+- The only supplied normal pose is reused for all four singing directions until directional artwork is provided.
+- Freeplay DJ / Character Select reuse base-game Boyfriend/GF assets.
+- DarkExplorer's 0.1% random Game Over hook is not implemented.
+- Terminal UI and Android software-keyboard input are not implemented.
+- The archive has not yet been tested in the Android game. Match API version 0.8.7 to the installed build.
 
-## Test target
-Official Friday Night Funkin' V-Slice / Polymod. This is a mod archive, not an APK.
+This is a mod archive, not an APK.
