@@ -1,0 +1,19 @@
+{
+  "normalDeathAppearance": "characters/eouser-death",
+  "rareGameOver": {
+    "id": "DarkExplorer",
+    "asset": "characters/eouser-darkexplorer.png",
+    "chance": 0.001,
+    "status": "asset included; random Game Over hook not yet implemented"
+  },
+  "terminal": {
+    "commands": [
+      "/set EoUser DarkExplorer",
+      "/set EoUser Normal",
+      "/chance EoUser",
+      "/help",
+      "/clear"
+    ],
+    "status": "command UI and Android text input not yet implemented"
+  }
+}
