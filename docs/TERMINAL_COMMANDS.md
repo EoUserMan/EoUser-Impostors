@@ -30,3 +30,13 @@ Effect:
 ## Implementation status
 
 This file defines the command behavior. The UI, parser, and Game Over hook still need to be implemented and tested against the exact Android engine/fork. The DarkExplorer PNG must be included in the mod assets before the variant can render.
+
+## UI implementation status
+
+A first touch-oriented Lua UI has been added at `mod/scripts/DevTerminal.lua`.
+It opens from the on-screen TERMINAL button or F2 on a physical keyboard and offers
+tap buttons for the documented commands. The DarkExplorer and Normal actions set
+the `eouserNextGameOverVariant` mod variable. This is an interface prototype:
+free-form text entry / Android keyboard support is not implemented yet, and the
+Game Over screen still needs a hook that consumes this variable and loads the
+corresponding image. It must be tested on the exact Android engine build.
