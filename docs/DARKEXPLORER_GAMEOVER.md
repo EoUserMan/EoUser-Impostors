@@ -1,15 +1,8 @@
-# DarkExplorer Game Over appearance
+# EoUser Game Over appearances
 
-The latest user-supplied artwork is the official EoUser death / Game Over appearance, named **DarkExplorer**.
+- The new black-suited image supplied by the creator is the normal EoUser death appearance. It is assigned to the character's firstDeath, deathLoop, and deathConfirm animations.
+- The earlier blue-hat / green-star image is kept as DarkExplorer artwork.
+- Desired rare chance: 0.1% (1 in 1,000) when no terminal override is active.
+- Desired command: /set EoUser DarkExplorer, applying once on the next Game Over.
 
-- Asset path in the mod: `mods/eouser-impostor/images/characters/eouser-special-gameover.png`
-- Source package: `EoUser_DarkExplorer_GameOver_Asset.zip`
-- Normal EoUser remains the playable character during the song.
-- On Game Over, show this image as the death-screen character artwork.
-- Random appearance chance: 0.1% (1 in 1,000) when no override is queued.
-- Terminal override `/set EoUser DarkExplorer` forces DarkExplorer on the next Game Over and is consumed once.
-- `/set EoUser Normal` forces the normal death appearance once.
-
-## Implementation status
-
-The image is packaged for import, but is not yet committed as a binary file in the GitHub repository. The Game Over state hook and random selection are not implemented or tested yet.
+The rare random selector and terminal override still require a V-Slice scripted Game Over hook. The current JSON and PNG assets alone do not implement random selection.
