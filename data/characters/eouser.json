@@ -1,0 +1,61 @@
+{
+  "version": "1.0.0",
+  "name": "EoUser",
+  "renderType": "sparrow",
+  "assetPath": "characters/eouser",
+  "scale": 1,
+  "healthIcon": {
+    "id": "eouser"
+  },
+  "isPixel": false,
+  "startingAnimation": "idle",
+  "singTime": 8,
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "eouser idle",
+      "frameRate": 24,
+      "looped": true
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "eouser sing",
+      "frameRate": 24
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "eouser sing",
+      "frameRate": 24
+    },
+    {
+      "name": "singUP",
+      "prefix": "eouser sing",
+      "frameRate": 24
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "eouser sing",
+      "frameRate": 24
+    },
+    {
+      "name": "singLEFTmiss",
+      "prefix": "eouser sing",
+      "frameRate": 24
+    },
+    {
+      "name": "singDOWNmiss",
+      "prefix": "eouser sing",
+      "frameRate": 24
+    },
+    {
+      "name": "singUPmiss",
+      "prefix": "eouser sing",
+      "frameRate": 24
+    },
+    {
+      "name": "singRIGHTmiss",
+      "prefix": "eouser sing",
+      "frameRate": 24
+    }
+  ]
+}
