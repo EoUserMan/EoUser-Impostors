@@ -3,44 +3,36 @@
 ## Milestone 0 — Repository foundation
 - [x] Create repository structure
 - [x] Write initial creative and technical documentation
-- [x] Change project target to Android/mobile FNF
-- [x] Record mobile engine candidates and licensing/compatibility checks
+- [x] Set Android/mobile FNF as the target
+- [x] Change the creative direction: EoUser is the playable protagonist
 - [ ] Pin one tested mobile engine commit
 
 ## Milestone 1 — First playable vertical slice
-- [x] Confirm Boyfriend (BF) remains the player character
 - [x] Receive EoUser idle and singing reference images
-- [ ] Convert EoUser into a complete engine-compatible sprite atlas
-- [ ] Create one stage background
+- [x] Receive a special alternate EoUser artwork
+- [ ] Configure EoUser in the player slot (player1)
+- [ ] Adapt the chart so the player controls EoUser
+- [ ] Convert the supplied drawings into an engine-compatible sprite atlas
+- [ ] Create a stage background
 - [ ] Produce one original, cleared song
 - [ ] Create Easy, Normal, and Hard charts
 - [ ] Build and install an Android test APK
-- [ ] Test a complete song on touch controls
+- [ ] Test a complete song with touch controls
 
-## Milestone 2 — Week 1: The Crewmate
+## Milestone 2 — Campaign
 - [ ] First Meeting
 - [ ] Suspicious
 - [ ] Ejected
+- [ ] 16, 28, Impostor
+- [ ] Copycat, The Unknown, Final Vote
 - [ ] Dialogue and week presentation
 
-## Milestone 3 — Week 2: EoUser
-- [ ] 16
-- [ ] 28
-- [ ] Impostor
-- [ ] Character and stage polish
-
-## Milestone 4 — Week 3: The Imitator
-- [ ] Copycat
-- [ ] The Unknown
-- [ ] Final Vote
-- [ ] Story conclusion and special events
-
-## Milestone 5 — Bonus and Freeplay
+## Milestone 3 — Bonus and Freeplay
 - [ ] Add original bonus tracks
 - [ ] Add Freeplay song list
 - [ ] Add credits for all licensed contributions
 
-## Milestone 6 — Release preparation
+## Milestone 4 — Release preparation
 - [ ] Full campaign playtest
 - [ ] Accessibility and difficulty pass
 - [ ] Credits and permissions review
@@ -48,5 +40,4 @@
 - [ ] Publish release notes
 
 ## Definition of done
-
 A track is complete only when its cleared audio, chart, character/stage assets, gameplay behavior, and in-game Android testing are all checked. Placeholder files and a successful compile are not enough to call a milestone playable.
