@@ -1,38 +1,27 @@
 # FNF: EoUser's Impostor
 
-An original Friday Night Funkin' fan-mod starring EoUser as the playable character.
+An original Friday Night Funkin' V-Slice mod starring EoUser as the playable character.
 
-**Project credits:** EoUser · EoUserAmong · Brazilian project 🇧🇷
+**Credits:** EoUser · EoUserAmong · Brazilian project 🇧🇷
 
-## Engine and format
+## First test build — v0.1.0
+- EoUser character and playable-player registry entries.
+- Original 32-second instrumental: First Meeting (120 BPM).
+- Easy chart with 96 notes.
+- Boyfriend remains the opponent.
+- Creator-supplied death artwork is assigned to EoUser's death animations.
+- DarkExplorer artwork is included separately.
 
-The project has migrated to the official **Friday Night Funkin' V-Slice / Polymod** mod format. The root _polymod_meta.json declares API template 0.8.0; this must be matched to the exact Android game version before release.
+## Download
+The complete mod archive is attached in the ChatGPT conversation as `EoUsers-Impostor-v0.1.0.fnfmod`. The repository contains the JSON source and build notes.
 
-- Character data: data/characters/eouser.json
-- Story level: data/levels/eouser-first-steps.json
-- Terminal command specification: data/terminal/eouser-terminal.json
-- Migration notes: docs/VSLICE_MIGRATION.md
+## Known unfinished features
+- All four singing directions temporarily reuse the provided standing pose.
+- Freeplay DJ / Character Select visuals reuse base-game Boyfriend/GF assets.
+- The terminal and Android keyboard command entry are not implemented.
+- DarkExplorer's 0.1% random Game Over trigger is not implemented.
+- The archive has not yet been tested inside the Android game.
 
-## Current status
+This is a mod archive, not an APK. Check that the installed game accepts API version 0.8.7 before testing.
 
-**V-Slice scaffold migrated — not yet playable.**
-
-This is not yet a playable mod or APK. The character data is drafted, but its Sparrow PNG/XML atlas still needs to be built from the artist's drawings. The V-Slice song chart/audio must be created or imported using the official Chart Editor FNFC workflow. The former Psych Engine Lua terminal has been removed; the V-Slice terminal and Android text input are not implemented yet.
-
-## Campaign plan
-
-| Week | Theme | Planned tracks |
-|---|---|---|
-| Week 1 — First Steps | EoUser's first rhythm battles | First Meeting, Suspicious, Ejected |
-| Week 2 — EoUserAmong | Channel references | 16, 28, Impostor |
-| Week 3 — The Imitator | A mysterious copycat | Copycat, The Unknown, Final Vote |
-
-## Creative and technical rules
-
-1. EoUser is the playable lead. BF may appear as a guest/rival.
-2. Preserve the artist's original design and credit the artist when their preferred credit name is provided.
-3. Use original or properly licensed music only.
-4. Keep Android touch gameplay and an accessible Easy difficulty as release requirements.
-5. Do not claim compatibility until the mod is loaded and tested in the target Android game build.
-
-See docs/VSLICE_MIGRATION.md for the exact remaining work.
+See [docs/BUILD_STATUS.md](docs/BUILD_STATUS.md).
