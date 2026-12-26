@@ -1,8 +1,8 @@
 # EoUser Game Over appearances
 
-- The new black-suited image supplied by the creator is the normal EoUser death appearance. It is assigned to the character's firstDeath, deathLoop, and deathConfirm animations.
-- The earlier blue-hat / green-star image is kept as DarkExplorer artwork.
+- The black-suited image most recently supplied by the creator is assigned to EoUser's normal death animation frames: firstDeath, deathLoop, and deathConfirm.
+- The earlier blue-hat / green-star image is included as the separate DarkExplorer artwork.
 - Desired rare chance: 0.1% (1 in 1,000) when no terminal override is active.
-- Desired command: /set EoUser DarkExplorer, applying once on the next Game Over.
+- Desired command: `/set EoUser DarkExplorer`, applying once on the next Game Over.
 
-The rare random selector and terminal override still require a V-Slice scripted Game Over hook. The current JSON and PNG assets alone do not implement random selection.
+**Status in v0.1.0:** the normal death artwork is wired into the character definition. DarkExplorer's random selector and terminal override are not yet connected to the Game Over state.
