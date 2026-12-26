@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="eouser.png">
+  <SubTexture name="eouser idle0000" x="0" y="0" width="512" height="512"/>
+  <SubTexture name="eouser left0000" x="512" y="0" width="512" height="512"/>
+  <SubTexture name="eouser down0000" x="1024" y="0" width="512" height="512"/>
+  <SubTexture name="eouser up0000" x="1536" y="0" width="512" height="512"/>
+  <SubTexture name="eouser right0000" x="2048" y="0" width="512" height="512"/>
+</TextureAtlas>
