@@ -1,41 +1,32 @@
 # Technical Notes
 
 ## Target platform
+Android, landscape orientation, official Friday Night Funkin' V-Slice. The mod uses Polymod, not Psych Engine Lua.
 
-Android phones in landscape orientation. The first release must support touch controls and avoid requiring a physical keyboard.
+## Mod metadata
+- Root file: _polymod_meta.json
+- Current API template: 0.8.0
+- The exact api_version must be confirmed against the installed Android FNF build before packaging.
 
-## Engine investigation
+## Character
+- Playable character ID: eouser
+- Data: data/characters/eouser.json
+- Render type: Sparrow atlas.
+- Required assets: images/characters/eouser.png and images/characters/eouser.xml.
+- The idle and singing references exist, but the atlas and directional animation frames are still to be built. Current JSON is a schema draft, not proof that the character loads.
 
-The official Codename Engine site currently lists stable downloads for Windows, macOS, and Linux, not Android. Community mobile ports exist, but they are separate projects and may be experimental. For that reason Codename Engine is not the first-release target.
+## Songs and levels
+V-Slice uses data/songs/<song-id>/ metadata/chart files and songs/<song-id>/ OGG audio. Charts should be created/imported through the official Chart Editor and exported as FNFC. Psych Engine chart JSON is not compatible.
+Story level data belongs in data/levels/.
 
-Prototype with a Psych Engine mobile fork, initially evaluating:
-- https://github.com/funkinjirachi/FNF-Psychmobile
-- https://github.com/klornothiz-ai/FNF-PsychEngine-Android
+## Terminal and Game Over variant
+The terminal's command contract is in data/terminal/eouser-terminal.json. The old Psych Lua interface is removed. A V-Slice scripted UI and Android soft-keyboard integration still need implementation against the exact game build. DarkExplorer's 0.1% chance and the manual override require a tested Game Over state hook.
 
-These are community projects, not official FNF releases. Before choosing one, verify its current source, license, supported Android version/ABI, mod folder format, touch controls, and whether its build workflow succeeds. Pin an exact commit; do not rely on a moving main branch.
-
-## Characters
-
-- Player: Boyfriend (BF), using the compatible engine's own base-game character assets.
-- Opponent: EoUser, based on the two user-provided reference images.
-- EoUser needs an engine-compatible Sparrow/TexturePacker atlas (or the format required by the chosen fork): idle, singLEFT, singDOWN, singUP, singRIGHT, miss animations, and health icon. The two supplied images are references, not a complete animation atlas.
-
-## Audio
-
-All included tracks must be original or properly licensed. Existing songs from VS Impostor and the Among Us Drip remix are references only unless permission is obtained. Keep editable project sources and export audio in the exact format required by the pinned engine.
-
-## Charts and difficulty
-
-Start with one short original song and one chart. Provide Easy, Normal, and Hard chart variants where supported. Easy should have fewer notes and generous timing, so the campaign is playable for beginners. Validate BPM, note timestamps, note ownership, and audio synchronization in-game.
-
-## Android testing checklist
-
-1. Build/install on a real Android device.
-2. Confirm landscape orientation and touch controls.
-3. Launch the mod and load its first song.
-4. Verify BF and EoUser animations, notes, health, pause, and results.
-5. Test Easy mode and Freeplay.
-6. Check memory use, audio sync, and app stability.
-7. Record the exact engine commit and device/build details.
-
-A repository scaffold or successful CI compile alone does not count as a playable release.
+## Android verification checklist
+1. Confirm the installed game version and matching Polymod API version.
+2. Install the mod through the game's supported mods/data-folder workflow.
+3. Verify EoUser appears in the character registry.
+4. Test all animations, note hits/misses, health icon, pause, and Game Over.
+5. Test Easy chart, Freeplay, Story Mode, touch controls, audio sync, and device stability.
+6. Verify terminal text entry using the Android software keyboard.
+7. Only then label a release playable.
