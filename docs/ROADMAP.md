@@ -1,43 +1,40 @@
 # Development Roadmap
 
-## Milestone 0 — Repository foundation
-- [x] Create repository structure
-- [x] Write initial creative and technical documentation
-- [x] Set Android/mobile FNF as the target
-- [x] Change the creative direction: EoUser is the playable protagonist
-- [ ] Pin one tested mobile engine commit
+## Milestone 0 — V-Slice migration
+- [x] Switch target to official FNF V-Slice / Polymod
+- [x] Add _polymod_meta.json
+- [x] Add V-Slice character data draft for EoUser
+- [x] Add V-Slice Story Level data draft
+- [x] Document V-Slice terminal command requirements
+- [x] Remove the Psych Engine Lua terminal
+- [ ] Confirm exact Android game version and API compatibility
 
-## Milestone 1 — First playable vertical slice
-- [x] Receive EoUser idle and singing reference images
-- [x] Receive a special alternate EoUser artwork
-- [ ] Configure EoUser in the player slot (player1)
-- [ ] Adapt the chart so the player controls EoUser
-- [ ] Convert the supplied drawings into an engine-compatible sprite atlas
-- [ ] Create a stage background
-- [ ] Produce one original, cleared song
-- [ ] Create Easy, Normal, and Hard charts
-- [ ] Build and install an Android test APK
-- [ ] Test a complete song with touch controls
+## Milestone 1 — First playable song
+- [ ] Build Sparrow atlas from artist-provided idle and singing drawings
+- [ ] Create missing directional frames/temporary pose mapping
+- [ ] Add EoUser health icon
+- [ ] Create original song audio
+- [ ] Create V-Slice chart in Chart Editor and export FNFC
+- [ ] Add chart metadata and OGG files under V-Slice paths
+- [ ] Confirm EoUser can be selected as player
+- [ ] Test Easy difficulty and Android touch controls
 
 ## Milestone 2 — Campaign
-- [ ] First Meeting
-- [ ] Suspicious
-- [ ] Ejected
+- [ ] First Meeting, Suspicious, Ejected
 - [ ] 16, 28, Impostor
 - [ ] Copycat, The Unknown, Final Vote
-- [ ] Dialogue and week presentation
+- [ ] Story level art, dialogue, and Freeplay ordering
 
-## Milestone 3 — Bonus and Freeplay
-- [ ] Add original bonus tracks
-- [ ] Add Freeplay song list
-- [ ] Add credits for all licensed contributions
+## Milestone 3 — Terminal and DarkExplorer
+- [ ] Implement a V-Slice scripted terminal UI
+- [ ] Implement Android soft-keyboard text input
+- [ ] Parse only allowlisted commands
+- [ ] Implement DarkExplorer Game Over override
+- [ ] Implement 0.1% random variant selection
+- [ ] Test override consumption and random behavior
 
-## Milestone 4 — Release preparation
-- [ ] Full campaign playtest
-- [ ] Accessibility and difficulty pass
+## Milestone 4 — Android release
+- [ ] Test on the exact official Android FNF build
+- [ ] Verify installation through the supported mod workflow
 - [ ] Credits and permissions review
-- [ ] Package and test Android release APK
-- [ ] Publish release notes
-
-## Definition of done
-A track is complete only when its cleared audio, chart, character/stage assets, gameplay behavior, and in-game Android testing are all checked. Placeholder files and a successful compile are not enough to call a milestone playable.
+- [ ] Package and test a release mod archive
