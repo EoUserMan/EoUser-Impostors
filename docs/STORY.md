@@ -2,18 +2,18 @@
 
 ## Premise
 
-Boyfriend and Girlfriend arrive aboard The Skeld and encounter a crewmate connected to the EoUserAmong universe. What begins as a playful rhythm battle gradually turns into a strange mystery.
+EoUser is the playable protagonist. The campaign follows EoUser through rhythm battles inspired by the EoUserAmong channel and its Among Us universe. Boyfriend (BF) may appear as a guest, rival, or cameo, but is not the default player character.
 
-## Week 1 — The Crewmate
-A first meeting establishes the ship, its crew, and the rhythm-battle challenge. The tone is playful and suspicious rather than frightening.
+## Week 1 — First Steps
+EoUser enters the rhythm-battle world and faces a friendly first challenge.
 
 Working tracks:
 1. First Meeting
 2. Suspicious
 3. Ejected
 
-## Week 2 — EoUser
-The story reveals EoUser's identity and references the channel's Among Us videos and recurring jokes.
+## Week 2 — EoUserAmong
+A celebratory week built around the channel's identity and recurring references.
 
 Working tracks:
 1. 16
@@ -21,7 +21,7 @@ Working tracks:
 3. Impostor
 
 ## Week 3 — The Imitator
-A mysterious figure begins copying familiar appearances. The final week resolves the mystery and brings the campaign to its conclusion.
+EoUser encounters a mysterious copycat. The story resolves the mystery through a final musical challenge. EoUser remains the playable character throughout.
 
 Working tracks:
 1. Copycat
@@ -31,5 +31,5 @@ Working tracks:
 ## Writing rules
 - Keep dialogue concise and character-driven.
 - Use original dialogue; do not reproduce dialogue from existing mods.
-- Treat horror elements as suspenseful and stylized, without graphic imagery.
-- Confirm all channel-specific references with the creator before they become canon.
+- Treat suspense elements as stylized and non-graphic.
+- Confirm channel-specific references with the creator before they become canon.
