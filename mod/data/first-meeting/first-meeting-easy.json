@@ -895,8 +895,8 @@
     "bpm": 100,
     "needsVoices": false,
     "speed": 1,
-    "player1": "bf",
-    "player2": "eouser",
+    "player1": "eouser",
+    "player2": "bf",
     "gfVersion": "gf",
     "stage": "stage",
     "validScore": true
