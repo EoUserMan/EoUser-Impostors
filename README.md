@@ -6,9 +6,9 @@ An original Friday Night Funkin' fan-mod inspired by the EoUserAmong channel and
 
 ## Project status
 
-Prototype v0.1 content has been assembled for **Android/mobile FNF** using a Psych Engine 0.7.x-style mod layout. Boyfriend (BF) remains the playable lead; EoUser is the opponent. The first package contains one Easy chart (First Meeting), a 57.6-second original demo instrumental, the EoUser character definition/atlas, and a Story Mode week manifest.
+Prototype v0.1 content has been assembled for **Android/mobile FNF** using a Psych Engine 0.7.x-style mod layout. EoUser is the playable lead; Boyfriend (BF) is no longer the required protagonist and can appear as a guest/rival if desired. The first package contains one Easy chart (First Meeting), a 57.6-second original demo instrumental, the EoUser character definition/atlas, and a Story Mode week manifest.
 
-The ZIP is a mod folder, **not an APK**. It has not yet been runtime-tested on the user's exact Android FNF build. Compatibility depends on the installed mobile fork and whether it supports external Psych 0.7.x mods. The singing reference is currently reused for all four directions; full directional animation and pixel-art cleanup remain future work. See `docs/ANDROID_PROTOTYPE.md`.
+The ZIP is a mod folder, **not an APK**. It has not yet been runtime-tested on the user's exact Android FNF build. Compatibility depends on the installed mobile fork and whether it supports external Psych 0.7.x mods. The supplied singing reference is currently reused for all four directions; full directional animation and pixel-art cleanup remain future work. See `docs/ANDROID_PROTOTYPE.md`.
 
 ## Engine direction
 
