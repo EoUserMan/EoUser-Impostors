@@ -1,99 +1,31 @@
 {
-  "version": "1.0.0",
-  "name": "EoUser",
-  "ownedChars": [
-    "eouser"
-  ],
-  "showUnownedChars": false,
-  "unlocked": true,
-  "freeplayStyle": "bf",
-  "stickerPack": "standard-bf",
-  "freeplayDJ": {
-    "assetPath": "freeplay/freeplay-boyfriend",
-    "scriptClass": "BoyfriendFreeplayDJ",
-    "fistPump": {
-      "introStartFrame": 0,
-      "introEndFrame": 4,
-      "loopStartFrame": 4,
-      "loopEndFrame": -1,
-      "introBadStartFrame": 0,
-      "introBadEndFrame": 4,
-      "loopBadStartFrame": 4,
-      "loopBadEndFrame": -1
-    },
-    "charSelect": {
-      "transitionDelay": 0.45
-    },
-    "text1": "EOUSER",
-    "text2": "BRAZILIAN RHYTHM CREWMATE",
-    "text3": "HIT THE BEAT!",
-    "useAnimatePosition": true,
-    "animations": [
-      {
-        "name": "intro",
-        "prefix": "Intro",
-        "animType": "framelabel"
-      },
-      {
-        "name": "idle",
-        "prefix": "Idle",
-        "animType": "framelabel"
-      },
-      {
-        "name": "idleEasterEgg",
-        "prefix": "AFK",
-        "animType": "framelabel"
-      },
-      {
-        "name": "confirm",
-        "prefix": "Confirm",
-        "animType": "framelabel"
-      },
-      {
-        "name": "fistPump",
-        "prefix": "Fist Pump",
-        "animType": "framelabel"
-      },
-      {
-        "name": "loss",
-        "prefix": "Fist Pump Loss",
-        "animType": "framelabel"
-      },
-      {
-        "name": "charSelect",
-        "prefix": "To Character Select",
-        "animType": "framelabel"
-      }
+  "version":"1.0.0",
+  "name":"EoUser",
+  "ownedChars":["eouser"],
+  "showUnownedChars":false,
+  "unlocked":true,
+  "freeplayStyle":"bf",
+  "stickerPack":"standard-bf",
+  "freeplayDJ":{
+    "assetPath":"freeplay/freeplay-boyfriend",
+    "scriptClass":"BoyfriendFreeplayDJ",
+    "fistPump":{"introStartFrame":0,"introEndFrame":4,"loopStartFrame":4,"loopEndFrame":-1,"introBadStartFrame":0,"introBadEndFrame":4,"loopBadStartFrame":4,"loopBadEndFrame":-1},
+    "charSelect":{"transitionDelay":0.45},
+    "text1":"EOUSER","text2":"BRAZILIAN RHYTHM CREWMATE","text3":"HIT THE BEAT!",
+    "useAnimatePosition":true,
+    "animations":[
+      {"name":"intro","prefix":"Intro","animType":"framelabel"},
+      {"name":"idle","prefix":"Idle","animType":"framelabel"},
+      {"name":"idleEasterEgg","prefix":"AFK","animType":"framelabel"},
+      {"name":"confirm","prefix":"Confirm","animType":"framelabel"},
+      {"name":"fistPump","prefix":"Fist Pump","animType":"framelabel"},
+      {"name":"loss","prefix":"Fist Pump Loss","animType":"framelabel"},
+      {"name":"charSelect","prefix":"To Character Select","animType":"framelabel"}
     ]
   },
-  "charSelect": {
-    "position": 8,
-    "gf": {
-      "assetPath": "charSelect/gfChill",
-      "animInfoPath": "charSelect/gfAnimInfo",
-      "visualizer": false
-    }
-  },
-  "results": {
-    "music": {
-      "PERFECT_GOLD": "resultsPERFECT",
-      "PERFECT": "resultsPERFECT",
-      "EXCELLENT": "resultsEXCELLENT",
-      "GREAT": "resultsNORMAL",
-      "GOOD": "resultsNORMAL",
-      "SHIT": "resultsSHIT"
-    },
-    "loss": [
-      {
-        "renderType": "animateatlas",
-        "scriptClass": "BFShitResults",
-        "zIndex": 500,
-        "offsets": [
-          570.5,
-          -390.5
-        ],
-        "loopFrameLabel": "Loop Start"
-      }
-    ]
+  "charSelect":{"position":8,"gf":{"assetPath":"charSelect/gfChill","animInfoPath":"charSelect/gfAnimInfo","visualizer":false}},
+  "results":{
+    "music":{"PERFECT_GOLD":"resultsPERFECT","PERFECT":"resultsPERFECT","EXCELLENT":"resultsEXCELLENT","GREAT":"resultsNORMAL","GOOD":"resultsNORMAL","SHIT":"resultsSHIT"},
+    "loss":[{"renderType":"animateatlas","scriptClass":"BFShitResults","zIndex":500,"offsets":[570.5,-390.5],"loopFrameLabel":"Loop Start"}]
   }
 }
