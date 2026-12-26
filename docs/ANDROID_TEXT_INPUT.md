@@ -1,15 +1,15 @@
-# Android terminal text input
+# Android text input for the V-Slice terminal
 
-The terminal needs a real editable field that opens the Android soft keyboard, accepts a command, and submits it to the allowlisted parser.
+The target is the official Friday Night Funkin' Android app using V-Slice / Polymod. The former Psych Engine Lua terminal has been removed and must not be reused.
 
-A Lua-only Psych Engine mod cannot reliably force the Android IME to appear on every mobile fork. HaxeFlixel input widgets have historically had Android soft-keyboard limitations; the engine's Android build may need a native input bridge. Some Psych Engine mobile builds also disable `runHaxeCode` / HScript.
+The terminal needs an editable text field that opens the Android software keyboard, accepts a command, and submits it to the allowlisted parser.
 
 ## Required implementation
-1. Confirm the exact Android FNF engine/fork and version.
-2. Use that build's supported text-input API or add a native Android soft-keyboard bridge to the engine source.
-3. Keep the terminal command parser allowlisted; never execute arbitrary Lua, Haxe, shell, or OS commands.
-4. Submit entered text to the allowlisted parser and display success/error feedback.
-5. Test on a real Android device with the soft keyboard.
+1. Confirm the exact installed V-Slice game build and its scripting API version.
+2. Use a V-Slice-supported scripted UI/input route or add a native bridge only if the modding API cannot expose Android text input.
+3. Parse only the documented commands in data/terminal/eouser-terminal.json.
+4. Display command results and dismiss the keyboard cleanly.
+5. Test on a real Android device.
 
 ## Current status
-The terminal's tap-command UI exists as a prototype. Free-form text input and native Android keyboard invocation are not yet implemented, because the target engine build is unknown. Do not mark this feature complete until the keyboard is confirmed to open and commands are accepted on-device.
+Not implemented. The terminal JSON is a command specification only. Do not claim the text field or Android keyboard works until tested on the target game build.
