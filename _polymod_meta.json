@@ -2,17 +2,11 @@
   "title": "FNF: EoUser's Impostor",
   "description": "An original Friday Night Funkin' V-Slice mod starring EoUser as the playable character.",
   "contributors": [
-    {
-      "name": "EoUser",
-      "role": "Creator and project lead"
-    },
-    {
-      "name": "EoUserAmong",
-      "role": "Channel and creative direction"
-    }
+    {"name":"EoUser","role":"Creator and project lead"},
+    {"name":"EoUserAmong","role":"Channel and creative direction"}
   ],
-  "homepage": "https://github.com/EoUserMan/EoUser-Impostors",
-  "api_version": "0.8.7",
-  "mod_version": "0.1.0",
-  "license": "All Rights Reserved"
+  "homepage":"https://github.com/EoUserMan/EoUser-Impostors",
+  "api_version":"0.8.7",
+  "mod_version":"0.1.0",
+  "license":"All Rights Reserved"
 }
