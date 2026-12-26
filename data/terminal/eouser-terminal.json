@@ -1,0 +1,25 @@
+{
+  "feature": "eouser-developer-terminal",
+  "targetEngine": "Friday Night Funkin' V-Slice / Polymod",
+  "targetApi": "0.8.0",
+  "status": "specification-only",
+  "commands": {
+    "/set EoUser DarkExplorer": {
+      "effect": "force DarkExplorer on next Game Over"
+    },
+    "/set EoUser Normal": {
+      "effect": "force normal EoUser appearance on next Game Over"
+    },
+    "/chance EoUser": {
+      "effect": "display 0.1% rare appearance chance"
+    },
+    "/clear": {
+      "effect": "clear pending override"
+    },
+    "/help": {
+      "effect": "list supported commands"
+    }
+  },
+  "androidTextInput": "Requires a V-Slice-supported scripted text input implementation; no Psych Engine Lua keyboard API is assumed.",
+  "safety": "Only allowlisted mod commands; never execute arbitrary shell or eval input."
+}
