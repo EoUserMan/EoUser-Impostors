@@ -1,0 +1,12 @@
+{
+  "feature": "rare-eouser-gameover",
+  "enabled": true,
+  "chance": 0.001,
+  "chancePercent": 0.1,
+  "rollWhen": "after a failed song, once per Game Over screen",
+  "selection": "uniform-random",
+  "variantId": "eouser-special-gameover",
+  "asset": "images/characters/eouser-special-gameover.png",
+  "fallback": "normal-eouser-gameover",
+  "notes": "The supplied navy-hat, green-glasses artwork is the rare variant reference. The image file still needs to be copied into this asset path and connected to the target Android engine's Game Over character hook."
+}
