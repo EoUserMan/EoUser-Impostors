@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "name": "FIRST STEPS",
+  "titleAsset": "storymenu/titles/eouser-first-steps",
+  "background": "#171525",
+  "songs": [
+    "first-meeting"
+  ],
+  "visible": true,
+  "props": []
+}
