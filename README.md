@@ -8,7 +8,7 @@ An original Friday Night Funkin' fan-mod inspired by the EoUserAmong channel and
 
 Early development — repository scaffold and creative design.
 
-The project is planned as a full campaign in classic FNF pixel-art style. Engine-specific runtime files, charts, music, sprites, and playable builds will be added and tested in later milestones. No playable build is claimed at this stage.
+Boyfriend (BF), the blue-haired protagonist from Friday Night Funkin', remains the playable lead. The project is planned as a full campaign in classic FNF pixel-art style. Engine-specific runtime files, charts, music, sprites, and playable builds will be added and tested in later milestones. No playable build is claimed at this stage.
 
 ## Planned campaign
 
@@ -22,7 +22,8 @@ Track names and story beats are working titles and may change during development
 
 ## Repository layout
 
-- `docs/` — story, art direction, milestones, and technical decisions
+- `docs/` — story, art direction, soundtrack plan, milestones, and technical decisions
+- `docs/SOUNDTRACK_PLAN.md` — campaign tracklist, Freeplay ideas, references, and audio-permission rules
 - `assets/characters/` — character concepts, sprites, and icons
 - `assets/stages/` — backgrounds and stage assets
 - `assets/songs/` — original music and audio exports
