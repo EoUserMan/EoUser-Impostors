@@ -6,9 +6,13 @@ An original Friday Night Funkin' fan-mod inspired by the EoUserAmong channel and
 
 ## Project status
 
-Early development — repository scaffold and creative design.
+Early development. The target is **Android/mobile FNF**, with touch controls and landscape gameplay. Boyfriend (BF), the blue-haired protagonist, remains the playable lead. EoUser is an opponent. The user's two character images are the visual reference for EoUser's idle and singing poses.
 
-Boyfriend (BF), the blue-haired protagonist from Friday Night Funkin', remains the playable lead. The project is planned as a full campaign in classic FNF pixel-art style. Engine-specific runtime files, charts, music, sprites, and playable builds will be added and tested in later milestones. No playable build is claimed at this stage.
+The repository currently contains project planning and technical setup only. It is **not yet a playable mod or APK**. Audio, engine-compatible sprite atlases, chart files, stage assets, and an Android test build still need to be produced and tested.
+
+## Engine direction
+
+The previous Codename Engine plan is no longer the primary mobile target: its official download page currently lists desktop builds, while community Android ports exist separately. The project will prototype against a Psych Engine mobile fork, then pin a specific commit after checking its license, mod format, and build reliability. See `docs/TECHNICAL_NOTES.md`.
 
 ## Planned campaign
 
@@ -18,12 +22,11 @@ Boyfriend (BF), the blue-haired protagonist from Friday Night Funkin', remains t
 | Week 2 — EoUser | The channel's Among Us identity | 16, 28, Impostor |
 | Week 3 — The Imitator | A mysterious copycat | Copycat, The Unknown, Final Vote |
 
-Track names and story beats are working titles and may change during development.
+Additional bonus/Freeplay references are listed in `docs/SOUNDTRACK_PLAN.md`.
 
 ## Repository layout
 
 - `docs/` — story, art direction, soundtrack plan, milestones, and technical decisions
-- `docs/SOUNDTRACK_PLAN.md` — campaign tracklist, Freeplay ideas, references, and audio-permission rules
 - `assets/characters/` — character concepts, sprites, and icons
 - `assets/stages/` — backgrounds and stage assets
 - `assets/songs/` — original music and audio exports
@@ -32,20 +35,16 @@ Track names and story beats are working titles and may change during development
 - `data/charts/` — note charts
 - `data/weeks/` — campaign/week definitions
 - `data/scripts/` — mod scripts
-- `source/` — optional source-side code and tooling
 
 ## Development principles
 
 1. Use original artwork, music, dialogue, and code wherever possible.
-2. Keep the classic FNF pixel-art look and readable gameplay.
-3. Build and test against a pinned engine version before claiming compatibility.
+2. Keep the classic FNF pixel-art look and readable mobile gameplay.
+3. Build and test on an Android-compatible engine before claiming compatibility.
 4. Do not include copyrighted game assets from other projects.
 5. Keep the mod separate from the base game's files.
+6. Make difficulty options accessible; an easier mode is planned.
 
-## Engine
+## Credits and permissions
 
-Codename Engine is the current candidate. The exact release/commit and its required mod folder format must be verified and pinned before engine-specific files are added.
-
-## Contributions
-
-This is a personal fan project. Check the roadmap before opening issues or proposing changes.
+Songs from other FNF mods and the Among Us Drip track are references for mood and inspiration, not cleared audio assets. Their original recordings will not be bundled unless the respective rights holders grant permission. The released soundtrack will use original compositions or properly licensed tracks.
