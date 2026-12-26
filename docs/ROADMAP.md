@@ -3,15 +3,19 @@
 ## Milestone 0 — Repository foundation
 - [x] Create repository structure
 - [x] Write initial creative and technical documentation
-- [ ] Verify the selected Codename Engine release and mod format
-- [ ] Pin the engine version and document setup
+- [x] Change project target to Android/mobile FNF
+- [x] Record mobile engine candidates and licensing/compatibility checks
+- [ ] Pin one tested mobile engine commit
 
-## Milestone 1 — Vertical slice
-- [ ] Finalize EoUser character design
-- [ ] Create one complete idle and four sing animations
+## Milestone 1 — First playable vertical slice
+- [x] Confirm Boyfriend (BF) remains the player character
+- [x] Receive EoUser idle and singing reference images
+- [ ] Convert EoUser into a complete engine-compatible sprite atlas
 - [ ] Create one stage background
-- [ ] Produce one original song
-- [ ] Build and test one chart in-game
+- [ ] Produce one original, cleared song
+- [ ] Create Easy, Normal, and Hard charts
+- [ ] Build and install an Android test APK
+- [ ] Test a complete song on touch controls
 
 ## Milestone 2 — Week 1: The Crewmate
 - [ ] First Meeting
@@ -31,13 +35,18 @@
 - [ ] Final Vote
 - [ ] Story conclusion and special events
 
-## Milestone 5 — Release preparation
+## Milestone 5 — Bonus and Freeplay
+- [ ] Add original bonus tracks
+- [ ] Add Freeplay song list
+- [ ] Add credits for all licensed contributions
+
+## Milestone 6 — Release preparation
 - [ ] Full campaign playtest
 - [ ] Accessibility and difficulty pass
 - [ ] Credits and permissions review
-- [ ] Package a release build
+- [ ] Package and test Android release APK
 - [ ] Publish release notes
 
 ## Definition of done
 
-A track is complete only when its audio, chart, character/stage assets, gameplay behavior, and in-game testing are all checked. A milestone is not complete merely because placeholder files exist.
+A track is complete only when its cleared audio, chart, character/stage assets, gameplay behavior, and in-game Android testing are all checked. Placeholder files and a successful compile are not enough to call a milestone playable.
